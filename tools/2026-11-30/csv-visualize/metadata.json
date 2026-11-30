@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "account": "datavizy",
+  "focus": "Data visualization, statistics, statistical analysis, and reproducible scientific computing",
+  "title": "One Simple Update for Many Categories: The Dirichlet Distribution",
+  "article": "articles/2026-11-30-dirichlet-multinomial-update.md",
+  "utility_kind": "csv-visualize",
+  "utility_title": "CSV Visualizer",
+  "utility_use_case": "A researcher receives a CSV of field measurements and needs a repeatable, headless plot for a report or pull request. They create a project-local environment with Matplotlib 3.10.8, run the documented scatter command using the two numeric column names, and review the JSON counts alongside the SVG. The plot helps inspect observed measurements and communicate them; Bayesian category-count modeling, uncertainty estimates, and any scientific conclusions remain separate analysis steps.",
+  "domain": "data visualization and scientific communication",
+  "tags": [
+    "bayesian-statistics",
+    "dirichlet",
+    "multinomial",
+    "data-visualization",
+    "scientific-python"
+  ],
+  "source": {
+    "book_label": "Think Bayes- Bayesian Statistics in Python, 2nd Edition",
+    "section_title": "0.10368 Now, we could choose a prior for the prevalences and do a Bayesian",
+    "book_sha256": "8082fd8fee7d1fe0d2ca0fedc0d818a9dd5ff09da973e973179938acc2e8f3b4",
+    "excerpt_sha256": "961355dcba0440fbda75884372f329bfa98af37a3cbd786aa329339b8d099de2",
+    "excerpt_truncated": false
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0502a7bb439afb91016b0dabde4f7887d086e3d3f284668d92",
+    "usage": {
+      "input_tokens": 4300,
+      "input_tokens_details": {
+        "cache_write_tokens": 4297,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 4297
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 3954,
+      "output_tokens_details": {
+        "reasoning_tokens": 133
+      },
+      "total_tokens": 8254
+    },
+    "generated_at": "2026-11-30T17:01:57.834618+00:00",
+    "estimated_standard_usd": 0.002407,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_0ab4c5db95467947016b0dac064eb087d0812f7c84e87cf738",
+      "usage": {
+        "input_tokens": 7951,
+        "input_tokens_details": {
+          "cache_write_tokens": 7948,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7948
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 961,
+        "output_tokens_details": {
+          "reasoning_tokens": 904
+        },
+        "total_tokens": 8912
+      },
+      "reviewed_at": "2026-11-30T17:02:17.294021+00:00",
+      "summary": "The worked examples, statistical explanations, glossary definitions, and README descriptions agree with the supplied source and data. No essential corrections are needed.",
+      "edits": [],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0012756
+    }
+  },
+  "validation": {
+    "article_words": 1381,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
