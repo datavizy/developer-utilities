@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "account": "datavizy",
+  "focus": "Data visualization, statistics, statistical analysis, and reproducible scientific computing",
+  "title": "From Rows to Rhythm: Summaries, Time Series, and Trustworthy Plots",
+  "article": "articles/2026-12-01-rows-rhythm-summaries-time-series-trustworthy-plots.md",
+  "utility_kind": "csv-visualize",
+  "utility_title": "CSV Visualizer: Reproducible Scatter Plots and Histograms",
+  "utility_use_case": "A field scientist receives a CSV of paired instrument readings and wants a quick, repeatable check for unusual spread or a distribution shift before computing station-by-day summaries. The utility creates a labeled scatter plot or histogram without requiring a graphical desktop, and reports how many numeric observations were retained or omitted. Its image can be stored beside the data and command record as an exploratory artifact. It does not replace timestamp validation, aggregation, uncertainty analysis, or causal reasoning.",
+  "domain": "data visualization and scientific communication",
+  "tags": [
+    "data-visualization",
+    "statistics",
+    "time-series",
+    "python",
+    "reproducibility"
+  ],
+  "source": {
+    "book_label": "Python in Excel Advanced- Mastering Data Analysis",
+    "section_title": "2 Bob 30 103 Tablet",
+    "book_sha256": "0fb335dff9b7e31d49d618f6fdb64cba54234fcfd09c3c97ed87d144b841e0f4",
+    "excerpt_sha256": "c3338eeb36f9d46f48e32cb2759f0b06a67868b623e797e14149dc8260492eea",
+    "excerpt_truncated": true
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0e458d22d5ec2f5b016b0efd4ffa6887d0a129c0ffd12a6924",
+    "usage": {
+      "input_tokens": 6460,
+      "input_tokens_details": {
+        "cache_write_tokens": 6457,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 6457
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 3926,
+      "output_tokens_details": {
+        "reasoning_tokens": 103
+      },
+      "total_tokens": 10386
+    },
+    "generated_at": "2026-12-01T17:01:59.029574+00:00",
+    "estimated_standard_usd": 0.002609,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_0bb04e774ee65fe4016b0efd874af087d085e055cdf204e7a3",
+      "usage": {
+        "input_tokens": 10114,
+        "input_tokens_details": {
+          "cache_write_tokens": 10111,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 10111
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1225,
+        "output_tokens_details": {
+          "reasoning_tokens": 1171
+        },
+        "total_tokens": 11339
+      },
+      "reviewed_at": "2026-12-01T17:02:17.245985+00:00",
+      "summary": "No essential technical corrections were identified. The worked arithmetic checks out, and the README matches the utility’s documented CLI behavior.",
+      "edits": [],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0016239000000000002
+    }
+  },
+  "validation": {
+    "article_words": 1757,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
