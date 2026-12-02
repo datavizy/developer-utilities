@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "account": "datavizy",
+  "focus": "Data visualization, statistics, statistical analysis, and reproducible scientific computing",
+  "title": "From CSV Rows to Reliable Numerical Pictures",
+  "article": "articles/2026-12-02-from-csv-rows-to-reliable-numerical-pictures.md",
+  "utility_kind": "csv-visualize",
+  "utility_title": "CSV Visualizer",
+  "utility_use_case": "A researcher receives a sensor export after each field session and wants a quick, reproducible check of temperature against response, or a histogram of a single measurement, before a deeper analysis. The utility creates a labeled SVG or PNG and reports how many rows were plotted or omitted. The researcher can then investigate missing or non-finite readings and preserve the figure with the analysis record, without treating an exploratory plot as an inferential or causal result.",
+  "domain": "data visualization and scientific communication",
+  "tags": [
+    "data-visualization",
+    "statistics",
+    "numpy",
+    "scientific-python",
+    "reproducibility"
+  ],
+  "source": {
+    "book_label": "Numerical Python - Scientific Computing and Data Science",
+    "section_title": "19 http://pep8.readthedocs.org",
+    "book_sha256": "1996af74aad64bb6adf63c7a488e74cd9d0c1b7c5bfc31fbce00e50a1ed4d9a9",
+    "excerpt_sha256": "2046991c045848ef5fa12208ecab2d85fad339c770faceb5b37a67af193c3886",
+    "excerpt_truncated": true
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0a07800068a494e8016b104ec03ab887d08f7916525ab004fe",
+    "usage": {
+      "input_tokens": 5921,
+      "input_tokens_details": {
+        "cache_write_tokens": 5918,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 5918
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 3957,
+      "output_tokens_details": {
+        "reasoning_tokens": 106
+      },
+      "total_tokens": 9878
+    },
+    "generated_at": "2026-12-02T17:01:16.113837+00:00",
+    "estimated_standard_usd": 0.0025705999999999997,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_002b48bdb09f82ba016b104edc7aac87d08fd9a880a3596b16",
+      "usage": {
+        "input_tokens": 9603,
+        "input_tokens_details": {
+          "cache_write_tokens": 9600,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9600
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1190,
+        "output_tokens_details": {
+          "reasoning_tokens": 1123
+        },
+        "total_tokens": 10793
+      },
+      "reviewed_at": "2026-12-02T17:01:27.375127+00:00",
+      "summary": "No essential technical corrections found. The worked sums, averages, buffer sizes, and strides are correct, and the README accurately describes the utility’s implemented filtering, plotting, and CLI behavior.",
+      "edits": [],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0015553000000000001
+    }
+  },
+  "validation": {
+    "article_words": 1579,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
