@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "account": "datavizy",
+  "focus": "Data visualization, statistics, statistical analysis, and reproducible scientific computing",
+  "title": "GeoPlan: When Geometry Becomes a Driving Planner",
+  "article": "articles/2026-12-28-geoplan-geometry-driving-planner.md",
+  "utility_kind": "csv-visualize",
+  "utility_title": "CSV Plot Exporter",
+  "utility_use_case": "A researcher exporting predicted and reference trajectory coordinates can use the utility to inspect numeric relationships or the distribution of a previously computed error column. It produces static SVG or PNG images for reports and review. It does not compute trajectory errors or assess planner quality.",
+  "domain": "data visualization and scientific communication",
+  "tags": [
+    "computer-vision",
+    "trajectory-planning",
+    "data-visualization",
+    "scientific-computing",
+    "robotics"
+  ],
+  "source": {
+    "provider": "arxiv",
+    "id": "arXiv:2612.41410",
+    "url": "https://arxiv.org/abs/2612.41410",
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "authors": [
+      "Zanming Huang",
+      "Zixun Huang",
+      "Cho-Ying Wu",
+      "Jinsu Yoo",
+      "Hengyuan Zhang",
+      "Zheda Mai",
+      "Xinyu Huang",
+      "Wei-Lun Chao",
+      "Liu Ren"
+    ],
+    "published": "2026-12-24T18:44:36Z",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "license": null,
+    "comment": "Project page: https://tzmhuang.github.io/geoplan/",
+    "excerpt_sha256": "00cb777befcd77c4bdb89d546fef75e06a50d6f8b30ea1bf0b7083d854f1fe33",
+    "excerpt_truncated": false,
+    "query": "cat:cs.LG OR cat:cs.CV",
+    "selection_seed": "2026-12-28|datavizy|arxiv|source|v2",
+    "retrieved_at": "2026-12-26T21:33:52.672963+00:00"
+  },
+  "product_brief": {
+    "product_capability": "A research prototype could export a labeled visualization of candidate and reference trajectory measurements from a documented CSV. It would support exploratory review of coordinate data, not trajectory prediction, safety certification, or implementation of GeoPlan.",
+    "dataset_requirements": "The plotting input is a UTF-8 CSV with a header and numeric columns selected for the plot. A trajectory review table could include sequence ID, timestamp, predicted forward and lateral coordinates, reference coordinates, units, and any separately computed error. Model training requires image or video data beyond this utility. Public driving datasets should be obtained from their official sources, with access and license terms checked directly; the paper abstract names no dataset.",
+    "application_fit": "Autonomous-driving and robotics researchers can use plots to inspect exported predicted and reference values during exploratory analysis and reporting. They must document coordinate frames, units, data selection, and omitted rows. The dataset-backed workflow aids visual inspection, but descriptive figures do not establish significance, causation, or safe closed-loop behavior.",
+    "mvp_scope": "Use one documented evaluation sequence, export timestamped predicted and reference forward positions, and create a scatter plot or a histogram of an error column computed elsewhere. Record units, coordinate conventions, and filtering choices. This is a focused data-review workflow, not a planner or a full paper reproduction.",
+    "feasibility_risks": "Mismatched units or coordinate frames can make a plausible plot misleading. Missing or nonfinite selected values are omitted and may be systematically distributed. Data access, image storage, model compute, and reuse licensing vary. This utility does not calculate metrics or evaluate closed-loop outcomes, and the supplied abstract lacks benchmark details and numerical results needed for reproduction."
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_067f0a77471f8e0e016b3032c0e2fc87d08538ecad5773492b",
+    "usage": {
+      "input_tokens": 2151,
+      "input_tokens_details": {
+        "cache_write_tokens": 2148,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2148
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4166,
+      "output_tokens_details": {
+        "reasoning_tokens": 179
+      },
+      "total_tokens": 6317
+    },
+    "generated_at": "2026-12-26T21:34:18.516023+00:00",
+    "estimated_standard_usd": 0.0022981,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_0ce3eeaf26d5066f016b3032dabaf887d09ed496474f891035",
+      "usage": {
+        "input_tokens": 5646,
+        "input_tokens_details": {
+          "cache_write_tokens": 5643,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5643
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2293,
+        "output_tokens_details": {
+          "reasoning_tokens": 1849
+        },
+        "total_tokens": 7939
+      },
+      "reviewed_at": "2026-12-26T21:34:35.878207+00:00",
+      "summary": "Corrected the direction of the coordinate-frame translation, removed author and submission-date details absent from the supplied metadata, and described utility complexity in terms of input size and retained data.",
+      "edits": [
+        {
+          "field": "article_markdown",
+          "old": "Now suppose the vehicle coordinate frame's origin is shifted $10$ m forward from the camera origin, with axes aligned. Translating each point into that frame gives $10+0=10$ m, $10+2.4=12.4$ m, and $10+5.0=15.0$ m.",
+          "new": "Now suppose the vehicle coordinate frame's origin is shifted $10$ m backward from the camera origin, with axes aligned. Translating each point into that frame gives $10+0=10$ m, $10+2.4=12.4$ m, and $10+5.0=15.0$ m."
+        },
+        {
+          "field": "article_markdown",
+          "old": "Huang et al., “GeoPlan: Geometric Foundation Model as a Planner,” arXiv:2612.41410, submitted December 24, 2026. [https://arxiv.org/abs/2612.41410](https://arxiv.org/abs/2612.41410).",
+          "new": "“GeoPlan: Geometric Foundation Model as a Planner,” arXiv:2612.41410. [https://arxiv.org/abs/2612.41410](https://arxiv.org/abs/2612.41410)."
+        },
+        {
+          "field": "utility_readme",
+          "old": "Parsing and filtering take $O(n)$ time for $n$ rows, with $O(n)$ storage for retained observations.",
+          "new": "Parsing and filtering take time linear in the CSV input size, with storage proportional to the retained observations."
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0017111
+    }
+  },
+  "validation": {
+    "article_words": 1617,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
