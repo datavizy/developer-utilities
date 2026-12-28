@@ -38,3 +38,4 @@
 | 2026-11-30 | [CSV Visualizer](tools/2026-11-30/csv-visualize/README.md) | data visualization and scientific communication | <!-- publication:2026-11-30 -->
 | 2026-12-01 | [CSV Visualizer: Reproducible Scatter Plots and Histograms](tools/2026-12-01/csv-visualize/README.md) | data visualization and scientific communication | <!-- publication:2026-12-01 -->
 | 2026-12-02 | [CSV Visualizer](tools/2026-12-02/csv-visualize/README.md) | data visualization and scientific communication | <!-- publication:2026-12-02 -->
+| 2026-12-28 | [CSV Plot Exporter](tools/2026-12-28/csv-visualize/README.md) | data visualization and scientific communication | <!-- publication:2026-12-28 -->
