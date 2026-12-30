@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "account": "datavizy",
+  "focus": "Data visualization, statistics, statistical analysis, and reproducible scientific computing",
+  "title": "Make Motion Evidence Visible: Connecting Video Questions to 4D Change",
+  "article": "articles/2026-12-30-make-motion-evidence-visible-4d-video.md",
+  "utility_kind": "csv-visualize",
+  "utility_title": "csv-visualize",
+  "utility_use_case": "A researcher exports numeric point coordinates or other prepared measurements to CSV and wants a fast, headless visual check before analysis. Use a scatter plot to inspect two numeric columns or a histogram to inspect one. The tool is descriptive only: it does not process video, estimate motion, or test scientific hypotheses.",
+  "domain": "data visualization and scientific communication",
+  "tags": [
+    "video",
+    "motion",
+    "data-visualization",
+    "statistics",
+    "computer-vision",
+    "reproducibility"
+  ],
+  "source": {
+    "provider": "arxiv",
+    "id": "arXiv:2612.47136",
+    "url": "https://arxiv.org/abs/2612.47136",
+    "title": "Grounding Video Understanding in 4D Motion Evidence",
+    "authors": [
+      "Xuejun Zhang",
+      "Jiateng Liu",
+      "Jeonghwan Kim",
+      "Cheng Qian",
+      "Jiarui Yao",
+      "Hui Ren",
+      "Heng Ji"
+    ],
+    "published": "2026-12-29T18:35:23Z",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "license": null,
+    "comment": "15 pages (including supplementary material), 4 figures",
+    "excerpt_sha256": "a0c8b4d122a8ebd55c2f0262896c8ab488ff2e0633053df32b44b96500184b54",
+    "excerpt_truncated": false,
+    "query": "cat:cs.LG OR cat:cs.CV",
+    "selection_seed": "2026-12-30|datavizy|arxiv|source|v2",
+    "retrieved_at": "2026-12-30T17:01:44.372094+00:00"
+  },
+  "product_brief": {
+    "product_capability": "A research workflow could pair video-question records with tracked object coordinates and derived motion features, then export selected numeric summaries as labeled plots for inspection. Such a workflow could help a team check whether object trajectories and camera-related fields look plausible before using them as evidence for a downstream model. It would not reproduce the paper’s perception, query grounding, tracking, or reasoning system.",
+    "dataset_requirements": "A useful source table could include video ID, timestamp or frame index, question or object ID, track-point ID, image-space x and y, and any documented camera-motion estimate, in CSV or another documented tabular format. TOMATO and CameraBench are named in the abstract as evaluation benchmarks, making them candidates to investigate. Obtain data from official project or paper pages where available, then verify access, annotations, terms, and redistribution rights; the abstract does not establish availability or licensing. Video files may require separate access and storage.",
+    "application_fit": "Video-understanding researchers, data curators, and evaluation teams could inspect trajectories, compare numeric ranges, and find incomplete or suspicious records before a more substantive evaluation. The utility supports a quick visual check on prepared measurements, not an automated judgment about whether a VLM answer is correct. Preserve object identity, units, question context, and coordinate convention alongside the data.",
+    "mvp_scope": "Start with one legally accessible, small set of videos and a CSV export of manually checked or already available track measurements. Use the utility to create a scatter plot of two numeric columns or a histogram of one. Record the coordinate convention and omitted-row count. Do not add model inference, video decoding, significance testing, or causal claims.",
+    "feasibility_risks": "Track tables may be sparse or large, and image-coordinate plots cannot by themselves separate object movement from camera movement. Units, frame timing, missingness, and object identity need documentation. Verify dataset access and reuse terms. This utility requires local Python and Matplotlib; a full perception and tracking workflow requires components beyond its scope. Evaluate research systems on suitable held-out data with an explicit protocol, since a descriptive plot is not a benchmark result."
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_029472f6affaef79016b3538f93d1487d0b3af585d24342774",
+    "usage": {
+      "input_tokens": 2266,
+      "input_tokens_details": {
+        "cache_write_tokens": 2263,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2263
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4648,
+      "output_tokens_details": {
+        "reasoning_tokens": 209
+      },
+      "total_tokens": 6914
+    },
+    "generated_at": "2026-12-30T17:02:08.711186+00:00",
+    "estimated_standard_usd": 0.0025506,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_0b4981a5f3bf890a016b353910f75087d091ed284c0fbc6341",
+      "usage": {
+        "input_tokens": 6223,
+        "input_tokens_details": {
+          "cache_write_tokens": 6220,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6220
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2283,
+        "output_tokens_details": {
+          "reasoning_tokens": 2228
+        },
+        "total_tokens": 8506
+      },
+      "reviewed_at": "2026-12-30T17:02:24.059905+00:00",
+      "summary": "No essential corrections identified. The worked arithmetic, paper claims, and utility documentation are grounded in the supplied data and executable source.",
+      "edits": [],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0017638000000000003
+    }
+  },
+  "validation": {
+    "article_words": 1819,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
