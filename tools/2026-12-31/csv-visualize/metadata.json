@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "account": "datavizy",
+  "focus": "Data visualization, statistics, statistical analysis, and reproducible scientific computing",
+  "title": "Planning for Enough Hits: Conformal Inference Before the Screening Starts",
+  "article": "articles/2026-12-31-planning-enough-hits-conformal-inference.md",
+  "utility_kind": "csv-visualize",
+  "utility_title": "CSV Visualizer",
+  "utility_use_case": "A screening scientist can export a score-versus-measurement scatter plot or a one-variable histogram from a local CSV, inspect numeric ranges and omitted rows, and share the resulting SVG or PNG with collaborators. This supports data review before a separate, properly specified count-inference workflow; it does not perform conformal inference.",
+  "domain": "data visualization and scientific communication",
+  "tags": [
+    "conformal-inference",
+    "data-visualization",
+    "screening",
+    "statistics",
+    "scientific-computing"
+  ],
+  "source": {
+    "provider": "arxiv",
+    "id": "arXiv:2612.48501",
+    "url": "https://arxiv.org/abs/2612.48501",
+    "title": "Conformal Inference on Success Counts: From Tests to Design",
+    "authors": [
+      "Yechen Fang",
+      "Rayane Laabid",
+      "Christine Shen",
+      "Hui Zou",
+      "Sean Xiang Yu",
+      "Archer Yi Yang"
+    ],
+    "published": "2026-12-30T14:06:57Z",
+    "primary_category": "stat.ME",
+    "categories": [
+      "stat.ME",
+      "stat.ML"
+    ],
+    "license": null,
+    "comment": "",
+    "excerpt_sha256": "503678c3d080edff21dd6fbfeb2fc10e28b8ad02bd2cfc7ee12e8b61aa9ee919",
+    "excerpt_truncated": false,
+    "query": "cat:stat.ME OR cat:stat.CO OR cat:stat.AP OR cat:stat.ML OR cat:stat.TH OR cat:stat.OT",
+    "selection_seed": "2026-12-31|datavizy|arxiv|source|v2",
+    "retrieved_at": "2026-12-31T17:01:29.541701+00:00"
+  },
+  "product_brief": {
+    "product_capability": "A CSV-based visualization step for screening research that exports labeled scatter plots or histograms of numeric score and measurement columns. It can support exploratory data checks and reproducible communication, but it does not calculate A-Hit, B-Hit, conformal p-values, or statistical guarantees.",
+    "dataset_requirements": "The utility accepts a UTF-8 CSV with a header and numeric selected columns. Scatter mode needs numeric x and y columns; histogram mode needs one numeric x column. A broader screening dataset may retain candidate IDs, predictions, outcomes, hit labels, and calibration-set membership. Public candidates include UCI repositories and government scientific portals, but availability, schema, and reuse licenses vary. Check each source’s current terms; the paper abstract does not name a dataset.",
+    "application_fit": "Scientists and statistical collaborators can use the exported graphics to inspect candidate scores and measurements before a separate formal analysis. The workflow helps communicate ranges and visible patterns from an applied dataset, while the calibration design, hit labels, and exchangeability assumptions remain matters for documented statistical review.",
+    "mvp_scope": "Use one local CSV and export one labeled SVG or PNG scatter plot or histogram. Retain the utility’s JSON summary of included and omitted rows. Keep data inspection separate from conformal count inference, and do not claim the plot establishes assumptions or predicts the number of future hits.",
+    "feasibility_risks": "The tool requires local CSV access and Matplotlib 3.10.8, omits missing, unparsable, and nonfinite selected values, and cannot validate labels, units, sampling design, or licensing. Large files may be memory-intensive and dense plots may be hard to read. A visual check cannot establish exchangeability or any inferential guarantee; evaluate data handling and output quality separately from statistical validity."
+  },
+  "generation": {
+    "model": "gpt-6-luna",
+    "response_id": "resp_0056dfd02bf9cb76016b368a69d59887d0adae5474bcb3b206",
+    "usage": {
+      "input_tokens": 2159,
+      "input_tokens_details": {
+        "cache_write_tokens": 2156,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 2156
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4471,
+      "output_tokens_details": {
+        "reasoning_tokens": 169
+      },
+      "total_tokens": 6630
+    },
+    "generated_at": "2026-12-31T17:01:55.930200+00:00",
+    "estimated_standard_usd": 0.0024514000000000003,
+    "pricing_reference": "https://developers.openai.com/api/docs/pricing",
+    "pricing_date": "2026-10-02",
+    "estimate_note": "Standard uncached token estimate; cache writes, discounts, and actual billing can differ.",
+    "editorial_review": {
+      "model": "gpt-6-luna",
+      "response_id": "resp_062d8f1c7ea302d4016b368a843d3487d0b9095498a8cf9601",
+      "usage": {
+        "input_tokens": 5989,
+        "input_tokens_details": {
+          "cache_write_tokens": 5986,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5986
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1589,
+        "output_tokens_details": {
+          "reasoning_tokens": 1304
+        },
+        "total_tokens": 7578
+      },
+      "reviewed_at": "2026-12-31T17:02:07.273196+00:00",
+      "summary": "Removed unsupported author names and specific public-data-source recommendations. The supplied example calculations and documented utility behavior otherwise check out.",
+      "edits": [
+        {
+          "field": "article_markdown",
+          "old": "Public candidates include UCI datasets and government scientific data portals, but access, schemas, and licenses vary by dataset and version. Inspect the source terms and availability before reuse; no particular public dataset is specified by the paper abstract.",
+          "new": "No particular public dataset is specified by the paper abstract. For any dataset chosen independently, inspect its current terms, availability, and schema before reuse."
+        },
+        {
+          "field": "article_markdown",
+          "old": "Fang, Yechen, Rayane Laabid, Christine Shen, Hui Zou, Sean Xiang Yu, and Archer Yi Yang. “Conformal Inference on Success Counts: From Tests to Design.” arXiv:2612.48501. [https://arxiv.org/abs/2612.48501](https://arxiv.org/abs/2612.48501).",
+          "new": "“Conformal Inference on Success Counts: From Tests to Design.” arXiv:2612.48501. [https://arxiv.org/abs/2612.48501](https://arxiv.org/abs/2612.48501)."
+        }
+      ],
+      "glossary_edits": [],
+      "fix_arithmetic_checks": [],
+      "estimated_standard_usd": 0.0013934000000000002
+    }
+  },
+  "validation": {
+    "article_words": 1863,
+    "glossary_terms": 10,
+    "source_copy_check": "passed",
+    "credential_check": "passed",
+    "editorial_punctuation_check": "passed",
+    "independent_technical_review": "passed",
+    "bash_syntax": "passed",
+    "utility_example": "passed",
+    "utility_tests": "passed"
+  }
+}
